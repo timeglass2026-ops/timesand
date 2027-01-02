@@ -1,25 +1,25 @@
 # Történetíró motor
 
-Frissítve: 2027-01-01 21:42 UTC. 68 mért rövid videóból, ebből 3D: 9.
+Frissítve: 2027-01-02 09:02 UTC. 70 mért rövid videóból, ebből 3D: 11.
 
-A középső videónk 733 nézést kap, a legjobb 2113-at. A videók 47%-a ér el 900-at.
+A középső videónk 744 nézést kap, a legjobb 2113-at. A videók 49%-a ér el 900-at.
 
 ## A következő történetek (ebben a sorrendben)
 
 Vár: 6, cél: 8. Most írni kell: 2.
 
-1. **hazassag** · motivum `te` · nyitas `targy` · motor `reveal_object`. Házasság: a mért 8 videó 1.19x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
+1. **hazassag** · motivum `te` · nyitas `targy` · motor `the_math`. Házasság: a mért 8 videó 1.11x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-2. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `other_side`. Gyerek és szülő ideje: a mért 18 videó 1.46x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
+2. **gyerek** · motivum `anya` · nyitas `ellentet` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 18 videó 1.35x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
    - pattern: A small thing mom did that the child only understands as a grown-up.
-3. **munka** · motivum `hos` · nyitas `targy` · motor `wrong_winner`. Munka vagy család: a mért 12 videó 1.06x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”.
+3. **idegen** · motivum `hos` · nyitas `targy` · motor `other_side`. Egy idegen: még nincs róla mérésünk, ki kell próbálni; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”.
    - pattern: Someone gives away what they needed themselves; the bill comes back years later.
-4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `secret_sacrifice`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
+4. **befektetes** · motivum `ket_fele` · nyitas `szam` · motor `the_math`. Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik.
    - pattern: Two people, the same start, one small difference; the gap grows in front of our eyes.
-5. **gyerek** · motivum `te` · nyitas `ellentet` · motor `other_side`. Gyerek és szülő ideje: a mért 18 videó 1.46x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
+5. **gyerek** · motivum `te` · nyitas `ellentet` · motor `secret_sacrifice`. Gyerek és szülő ideje: a mért 18 videó 1.35x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
    - pattern: The viewer finds themselves in it: a thing everybody has done.
-6. **hazassag** · motivum `felnez` · nyitas `targy` · motor `reveal_object`. Házasság: a mért 8 videó 1.19x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”.
-   - pattern: Everybody looks down, ONE person looks up and sees what the others miss.
+6. **nagyszulo** · motivum `anya` · nyitas `targy` · motor `other_side`. Nagyszülő és unoka: még nincs róla mérésünk, ki kell próbálni; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”.
+   - pattern: A small thing mom did that the child only understands as a grown-up.
 
 ## Témák a saját számaink szerint
 
@@ -27,14 +27,14 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 | téma | index | videó | ebből 3D |
 |---|---|---|---|
-| gyerek és szülő ideje | 1.46 | 18 | 2 |
-| házasság | 1.19 | 8 | 2 |
-| idősödő szülők | 1.09 | 13 | 1 |
-| munka vagy család | 1.06 | 12 | 0 |
-| pénz a családban | 1.00 | 13 | 1 |
-| barátság | 0.84 | 2 | 1 |
-| befektetés: mire képes a pénz és az idő | 0.79 | 1 | 1 |
-| testvérek | 0.77 | 1 | 1 |
+| gyerek és szülő ideje | 1.35 | 18 | 2 |
+| befektetés: mire képes a pénz és az idő | 1.18 | 2 | 2 |
+| pénz a családban | 1.14 | 14 | 2 |
+| házasság | 1.11 | 8 | 2 |
+| idősödő szülők | 1.02 | 13 | 1 |
+| munka vagy család | 0.99 | 12 | 0 |
+| barátság | 0.90 | 2 | 1 |
+| testvérek | 0.76 | 1 | 1 |
 
 ## A 2. mondat, ahol a legtöbben elmennek
 
@@ -64,12 +64,14 @@ Vár: 6, cél: 8. Most írni kell: 2.
 
 ## Kiment 3D filmek
 
-- I own my neighbor's house. He has no idea.: 34 nézés, index 0.48 (penz)
-- She buried a jar with my name on it: 1131 nézés, index 1.95 (gyerek)
-- I bought dinner for an empty chair. 9 years.: 52 nézés, index 0.49 (testverek)
-- My wife stole $20 from me every Friday.: 4 nézés, index 0.64 (hazassag)
-- My dad fished 9 years without a hook.: 326 nézés, index 0.97 (szulok)
-- Seat 14 was sold every Friday. Nobody sat there.: 1024 nézés, index 1.98 (hazassag)
-- My brother quit saving at 30. He still beat me.: 161 nézés, index 0.55 (befektetes)
-- The smartest kid failed every test. On purpose.: 1000 nézés, index 1.89 (gyerek)
-- Every Friday I cut the power in my own restaurant.: 41 nézés, index 0.57 (barat)
+- I own my neighbor's house. He has no idea.: 34 nézés, index 0.45 (penz)
+- She buried a jar with my name on it: 1131 nézés, index 1.79 (gyerek)
+- I bought dinner for an empty chair. 9 years.: 52 nézés, index 0.47 (testverek)
+- My wife stole $20 from me every Friday.: 4 nézés, index 0.59 (hazassag)
+- My dad fished 9 years without a hook.: 326 nézés, index 0.89 (szulok)
+- Seat 14 was sold every Friday. Nobody sat there.: 1024 nézés, index 1.81 (hazassag)
+- My brother quit saving at 30. He still beat me.: 161 nézés, index 0.50 (befektetes)
+- The smartest kid failed every test. On purpose.: 1000 nézés, index 1.73 (gyerek)
+- Every Friday I cut the power in my own restaurant.: 253 nézés, index 0.73 (barat)
+- My mother sold her wedding ring 11 times.: 1268 nézés, index 2.04 (penz)
+- I paid my daughter $5 for every dinner I missed.: 1258 nézés, index 2.02 (befektetes)

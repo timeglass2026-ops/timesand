@@ -1,6 +1,6 @@
 # YouTube-csapat: heti kép
 
-Frissítve: 2027-01-01 21:42 UTC. A saját YouTube-számainkból, automatikusan.
+Frissítve: 2027-01-02 09:02 UTC. A saját YouTube-számainkból, automatikusan.
 
 ## Az egy javítás
 
@@ -22,7 +22,7 @@ Egy kimondott szó most 0.62 mp film, ezért 32 mp-be 51 szó fér.
 A 2 mp, ami alatt a legtöbben elmennek, és ami közben elhangzik. Legújabb felül.
 
 - **My dad fished 9 years without a hook.** (24 mp): 4.0-6.0 mp, -19%, beszéd nélkül; 8 mp-nél még nézi: 54%
-- **She buried a jar with my name on it** (24 mp): 1.0-3.0 mp, -10%, beszéd nélkül; 8 mp-nél még nézi: 67%
+- **She buried a jar with my name on it** (24 mp): 1.0-3.0 mp, -9%, beszéd nélkül; 8 mp-nél még nézi: 67%
 - **Dad got lost every night. The same ten-minute road.** (33 mp): 4.5-6.5 mp, -20%, „One road. How do you get lost?”; 8 mp-nél még nézi: 54%
 - **Same pay. Two dads. Whose son still visits?** (38 mp): 6.0-8.0 mp, -16%, „Guess whose son still visits every Sunday?”; 8 mp-nél még nézi: 65%
 - **Two brothers. Same $200 a month. Who owns the building?** (32 mp): 4.5-6.5 mp, -25%, „Same two hundred a month. Guess who won?”; 8 mp-nél még nézi: 58%

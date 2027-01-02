@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01 21:42 UTC",
+ "updated": "2027-01-02 09:02 UTC",
  "based_on": 46,
  "min_views": 300,
  "kind_weights": {
-  "long": 0.08,
-  "short": 0.08,
-  "compare": 0.17,
+  "long": 0.083,
+  "short": 0.083,
+  "compare": 0.176,
   "ages": 0.014,
-  "legend": 0.08,
-  "drama": 0.08,
-  "film": 0.333,
-  "rope": 0.08,
-  "film3d": 0.08
+  "legend": 0.083,
+  "drama": 0.083,
+  "film": 0.309,
+  "rope": 0.083,
+  "film3d": 0.083
  },
  "max_seconds": {
   "long": 47,
@@ -38,7 +38,7 @@
    "name": "YouTube Shorts",
    "status": "adat",
    "videos": 74,
-   "views": 47229,
+   "views": 48548,
    "times_et": [
     "12:30",
     "16:00",
@@ -286,7 +286,7 @@
     },
     {
      "kind": "adat",
-     "text": "'Same pay. Two dads. Whose son still visits?': átlag 51% végignézve, vagyis kb. 19 mp után mennek el."
+     "text": "'Same pay. Two dads. Whose son still visits?': átlag 51% végignézve, vagyis kb. 20 mp után mennek el."
     },
     {
      "kind": "adat",

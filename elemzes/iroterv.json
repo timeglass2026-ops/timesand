@@ -1,73 +1,73 @@
 {
- "updated": "2027-01-01 21:42 UTC",
- "mert": 68,
- "mert_3d": 9,
+ "updated": "2027-01-02 09:02 UTC",
+ "mert": 70,
+ "mert_3d": 11,
  "plafon": {
-  "kozep": 733,
+  "kozep": 744,
   "legjobb": 2113,
-  "atment": 47
+  "atment": 49
  },
  "temak": [
   {
    "tema": "gyerek",
    "nev": "gyerek és szülő ideje",
-   "index": 1.457,
+   "index": 1.349,
    "videok": 18,
+   "uj": 2
+  },
+  {
+   "tema": "befektetes",
+   "nev": "befektetés: mire képes a pénz és az idő",
+   "index": 1.176,
+   "videok": 2,
+   "uj": 2
+  },
+  {
+   "tema": "penz",
+   "nev": "pénz a családban",
+   "index": 1.141,
+   "videok": 14,
    "uj": 2
   },
   {
    "tema": "hazassag",
    "nev": "házasság",
-   "index": 1.188,
+   "index": 1.109,
    "videok": 8,
    "uj": 2
   },
   {
    "tema": "szulok",
    "nev": "idősödő szülők",
-   "index": 1.094,
+   "index": 1.023,
    "videok": 13,
    "uj": 1
   },
   {
    "tema": "munka",
    "nev": "munka vagy család",
-   "index": 1.056,
+   "index": 0.994,
    "videok": 12,
    "uj": 0
   },
   {
-   "tema": "penz",
-   "nev": "pénz a családban",
-   "index": 0.998,
-   "videok": 13,
-   "uj": 1
-  },
-  {
    "tema": "barat",
    "nev": "barátság",
-   "index": 0.839,
+   "index": 0.899,
    "videok": 2,
-   "uj": 1
-  },
-  {
-   "tema": "befektetes",
-   "nev": "befektetés: mire képes a pénz és az idő",
-   "index": 0.787,
-   "videok": 1,
    "uj": 1
   },
   {
    "tema": "testverek",
    "nev": "testvérek",
-   "index": 0.77,
+   "index": 0.762,
    "videok": 1,
    "uj": 1
   }
  ],
  "motivumok": {
   "felnez": {
-   "ho": 0.816,
+   "ho": 0.807,
    "nezes": 209272,
    "peldak": [
     {
@@ -83,7 +83,7 @@
    ]
   },
   "anya": {
-   "ho": 0.98,
+   "ho": 0.986,
    "nezes": 3576851,
    "peldak": [
     {
@@ -130,12 +130,12 @@
    ]
   },
   "ket_fele": {
-   "ho": 0.275,
+   "ho": 0.083,
    "nezes": 0,
    "peldak": []
   },
   "te": {
-   "ho": 0.974,
+   "ho": 0.98,
    "nezes": 3290288,
    "peldak": [
     {
@@ -156,7 +156,7 @@
    ]
   },
   "alarc": {
-   "ho": 0.007,
+   "ho": 0.002,
    "nezes": 0,
    "peldak": []
   },
@@ -191,8 +191,8 @@
    "motivum": "te",
    "minta": "The viewer finds themselves in it: a thing everybody has done.",
    "nyitas": "targy",
-   "motor": "reveal_object",
-   "index": 1.188,
+   "motor": "the_math",
+   "index": 1.109,
    "videok": 8,
    "uj_videok": 2,
    "peldak": [
@@ -200,7 +200,7 @@
     "When your teacher CALLS your mom 📞",
     "Not Your Mom 😨"
    ],
-   "miert": "Házasság: a mért 8 videó 1.19x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
+   "miert": "Házasság: a mért 8 videó 1.11x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
   },
   {
    "tema": "gyerek",
@@ -208,8 +208,8 @@
    "motivum": "anya",
    "minta": "A small thing mom did that the child only understands as a grown-up.",
    "nyitas": "ellentet",
-   "motor": "other_side",
-   "index": 1.457,
+   "motor": "secret_sacrifice",
+   "index": 1.349,
    "videok": 18,
    "uj_videok": 2,
    "peldak": [
@@ -217,24 +217,24 @@
     "When your teacher CALLS your mom 📞",
     "What Does Mom Even Eat?"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 18 videó 1.46x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
+   "miert": "Gyerek és szülő ideje: a mért 18 videó 1.35x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
   },
   {
-   "tema": "munka",
-   "tema_hu": "munka vagy család",
+   "tema": "idegen",
+   "tema_hu": "egy idegen",
    "motivum": "hos",
    "minta": "Someone gives away what they needed themselves; the bill comes back years later.",
    "nyitas": "targy",
-   "motor": "wrong_winner",
-   "index": 1.056,
-   "videok": 12,
+   "motor": "other_side",
+   "index": 1.0,
+   "videok": 0,
    "uj_videok": 0,
    "peldak": [
     "He Gave Everyone A Piece Of His Heart ❤️",
     "He Saved Everyone. Then He Fell.",
     "She Gave Him Her Last Thread ❤️"
    ],
-   "miert": "Munka vagy család: a mért 12 videó 1.06x a szokásosat hozta; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
+   "miert": "Egy idegen: még nincs róla mérésünk, ki kell próbálni; a világban most ez megy: „He Gave Everyone A Piece Of His Heart ❤️”."
   },
   {
    "tema": "befektetes",
@@ -242,10 +242,10 @@
    "motivum": "ket_fele",
    "minta": "Two people, the same start, one small difference; the gap grows in front of our eyes.",
    "nyitas": "szam",
-   "motor": "secret_sacrifice",
-   "index": 0.787,
-   "videok": 1,
-   "uj_videok": 1,
+   "motor": "the_math",
+   "index": 1.176,
+   "videok": 2,
+   "uj_videok": 2,
    "peldak": [],
    "miert": "Minden 4. film befektetős: ezt kérted, és a számai alapján ritkul vagy sűrűsödik."
   },
@@ -255,8 +255,8 @@
    "motivum": "te",
    "minta": "The viewer finds themselves in it: a thing everybody has done.",
    "nyitas": "ellentet",
-   "motor": "other_side",
-   "index": 1.457,
+   "motor": "secret_sacrifice",
+   "index": 1.349,
    "videok": 18,
    "uj_videok": 2,
    "peldak": [
@@ -264,23 +264,24 @@
     "When your teacher CALLS your mom 📞",
     "Not Your Mom 😨"
    ],
-   "miert": "Gyerek és szülő ideje: a mért 18 videó 1.46x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
+   "miert": "Gyerek és szülő ideje: a mért 18 videó 1.35x a szokásosat hozta; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
   },
   {
-   "tema": "hazassag",
-   "tema_hu": "házasság",
-   "motivum": "felnez",
-   "minta": "Everybody looks down, ONE person looks up and sees what the others miss.",
+   "tema": "nagyszulo",
+   "tema_hu": "nagyszülő és unoka",
+   "motivum": "anya",
+   "minta": "A small thing mom did that the child only understands as a grown-up.",
    "nyitas": "targy",
-   "motor": "reveal_object",
-   "index": 1.188,
-   "videok": 8,
-   "uj_videok": 2,
+   "motor": "other_side",
+   "index": 1.0,
+   "videok": 0,
+   "uj_videok": 0,
    "peldak": [
-    "What If You Were the Only One Who Looked Up?",
-    "Dopamine is addicting you to your phone... BE DIFFERENT !"
+    "The Second You Sit Down, Mom Walks In 😭",
+    "When your teacher CALLS your mom 📞",
+    "What Does Mom Even Eat?"
    ],
-   "miert": "Házasság: a mért 8 videó 1.19x a szokásosat hozta; a világban most ez megy: „What If You Were the Only One Who Looked Up?”."
+   "miert": "Nagyszülő és unoka: még nincs róla mérésünk, ki kell próbálni; a világban most ez megy: „The Second You Sit Down, Mom Walks In 😭”."
   }
  ],
  "magok": [
@@ -369,56 +370,68 @@
   {
    "cim": "I own my neighbor's house. He has no idea.",
    "tema": "penz",
-   "index": 0.48,
+   "index": 0.448,
    "nezes": 34
   },
   {
    "cim": "She buried a jar with my name on it",
    "tema": "gyerek",
-   "index": 1.952,
+   "index": 1.789,
    "nezes": 1131
   },
   {
    "cim": "I bought dinner for an empty chair. 9 years.",
    "tema": "testverek",
-   "index": 0.493,
+   "index": 0.471,
    "nezes": 52
   },
   {
    "cim": "My wife stole $20 from me every Friday.",
    "tema": "hazassag",
-   "index": 0.641,
+   "index": 0.59,
    "nezes": 4
   },
   {
    "cim": "My dad fished 9 years without a hook.",
    "tema": "szulok",
-   "index": 0.969,
+   "index": 0.888,
    "nezes": 326
   },
   {
    "cim": "Seat 14 was sold every Friday. Nobody sat there.",
    "tema": "hazassag",
-   "index": 1.975,
+   "index": 1.808,
    "nezes": 1024
   },
   {
    "cim": "My brother quit saving at 30. He still beat me.",
    "tema": "befektetes",
-   "index": 0.546,
+   "index": 0.499,
    "nezes": 161
   },
   {
    "cim": "The smartest kid failed every test. On purpose.",
    "tema": "gyerek",
-   "index": 1.889,
+   "index": 1.729,
    "nezes": 1000
   },
   {
    "cim": "Every Friday I cut the power in my own restaurant.",
    "tema": "barat",
-   "index": 0.567,
-   "nezes": 41
+   "index": 0.726,
+   "nezes": 253
+  },
+  {
+   "cim": "My mother sold her wedding ring 11 times.",
+   "tema": "penz",
+   "index": 2.035,
+   "nezes": 1268
+  },
+  {
+   "cim": "I paid my daughter $5 for every dinner I missed.",
+   "tema": "befektetes",
+   "index": 2.019,
+   "nezes": 1258
   }
  ]
 }
