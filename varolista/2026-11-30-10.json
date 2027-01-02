@@ -583,5 +583,26 @@
   "youtube": "https://youtube.com/shorts/78XlbpImnbw"
  },
  "errors": {},
- "posted_at": "2026-12-02T13:14:11"
+ "posted_at": "2026-12-02T13:14:11",
+ "kezi": {
+  "youtube": {
+   "views": 185,
+   "stayed_pct": 25.4,
+   "likes": 3,
+   "subs": 0,
+   "avg_s": 7.8,
+   "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-03 14:40 (Claude olvasta ki)"
+  },
+  "tiktok": {
+   "views": 280,
+   "likes": 3,
+   "avg_s": 4.83,
+   "full_pct": 3.4,
+   "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-03 14:40 (Claude olvasta ki)"
+  },
+  "facebook": {
+   "views": 210,
+   "source": "YouTube Studio / TikTok Studio / Facebook, 2026-12-03 14:40 (Claude olvasta ki)"
+  }
+ }
 }
