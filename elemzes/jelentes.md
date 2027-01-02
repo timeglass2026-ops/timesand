@@ -1,12 +1,12 @@
 # Elemzés
 
-Frissítve: 2027-01-02 09:02 UTC
+Frissítve: 2027-01-02 16:14 UTC
 
 Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform működéséből következtetünk, amíg nincs elég adat.
 
 ## Platformonként
 
-### YouTube Shorts (adat, 74 videó, 48548 megtekintés)
+### YouTube Shorts (adat, 74 videó, 49041 megtekintés)
 
 - [adat] Csatorna (2026-12-01 22:43): 1,6 E megtekintés 28 nap alatt, 4 feliratkozó; 95,9% a Shorts-feedből jön, vagyis szinte minden néző idegen, aki lapoz.
 - [adat] Átlagosan csak 47% marad ott az első másodpercek után (53% ellapozza). A cél 70% fölött: ez a legnagyobb gyengeségünk.
@@ -243,11 +243,11 @@ Jelölés: **[adat]** = a saját számaink, **[feltételezés]** = a platform m�
   - jobb jelenet kell: 2. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 3. (film): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 4. (film): rövidebb jelenet, az első másodpercben új látvánnyal
-- **My mother sold her wedding ring 11 times.** (film3d, 0 s): 1139 megtekintés (YouTube Shorts 1139), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My mother sold her wedding ring 11 times.** (film3d, 0 s): 1155 megtekintés (YouTube Shorts 1155), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **I paid my daughter $5 for every dinner I missed.** (film3d, 0 s): 997 megtekintés (YouTube Shorts 997), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My son made me a visitor badge. For our house.** (film3d, 0 s): 702 megtekintés (YouTube Shorts 702), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **My grandson is 30. I still tie his shoes.** (film3d, 0 s): 542 megtekintés (YouTube Shorts 542), átlag 0% végignézve, 8 mp-nél még nézi: 0%
-- **Every Sunday, I fake being asleep in his car.** (film3d, 0 s): 502 megtekintés (YouTube Shorts 502), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **Every Sunday, I fake being asleep in his car.** (film3d, 0 s): 917 megtekintés (YouTube Shorts 917), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My son made me a visitor badge. For our house.** (film3d, 0 s): 729 megtekintés (YouTube Shorts 729), átlag 0% végignézve, 8 mp-nél még nézi: 0%
+- **My grandson is 30. I still tie his shoes.** (film3d, 0 s): 577 megtekintés (YouTube Shorts 577), átlag 0% végignézve, 8 mp-nél még nézi: 0%
 - **My dad fished 9 years without a hook.** (film3d, 24 s): 284 megtekintés (YouTube Shorts 284), átlag 79% végignézve, 8 mp-nél még nézi: 54%; itt mennek el a legtöbben: 2. jelenet (468 Sundays, 3-5 s)
   - jobb jelenet kell: 1. (no hook): rövidebb jelenet, az első másodpercben új látvánnyal
   - jobb jelenet kell: 2. (468 Sundays): rövidebb jelenet, az első másodpercben új látvánnyal

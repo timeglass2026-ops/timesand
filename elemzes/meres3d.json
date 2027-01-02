@@ -1,32 +1,32 @@
 {
- "updated": "2027-01-02 09:02 UTC",
+ "updated": "2027-01-02 16:14 UTC",
  "min_films": 5,
  "films": [
   {
    "key": "2026-12-28-13",
    "title": "My mother sold her wedding ring 11 times.",
    "posted_at": "2026-12-31T13:56:18",
-   "age_h": 43,
+   "age_h": 50,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
    "title_shape": "statement",
    "topic": "money",
-   "views": 1139,
-   "v48": 1268,
-   "estimate": true,
+   "views": 1155,
+   "v48": 1150,
+   "estimate": false,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "UrMSV-KlR4E",
    "lesson": {
     "verdict": "jobb",
-    "ratio": 3.89,
+    "ratio": 3.53,
     "good": [
      "reach"
     ],
     "bad": [],
     "reasons": [
-     "1,268 nézés 48 óra alatt (becslés), az előző 5 medián 326: 3.89x"
+     "1,150 nézés 48 óra alatt, az előző 5 medián 326: 3.53x"
     ],
     "writer": "BETTER than the 5 before (reach): film3d 0 s, title shape statement, topic money - keep what made it work."
    },
@@ -35,42 +35,10 @@
    "helyszin": "régi bolt pultja: polcok"
   },
   {
-   "key": "2026-12-28-14",
-   "title": "I paid my daughter $5 for every dinner I missed.",
-   "posted_at": "2026-12-31T18:59:23",
-   "age_h": 38,
-   "format": "film3d",
-   "kind": "film3d",
-   "seconds": 0,
-   "title_shape": "statement",
-   "topic": "money",
-   "views": 997,
-   "v48": 1258,
-   "estimate": true,
-   "stayed": null,
-   "avg_pct": null,
-   "youtube_id": "A59dWQ19giQ",
-   "lesson": {
-    "verdict": "jobb",
-    "ratio": 1.26,
-    "good": [
-     "reach"
-    ],
-    "bad": [],
-    "reasons": [
-     "1,258 nézés 48 óra alatt (becslés), az előző 5 medián 1,000: 1.26x"
-    ],
-    "writer": "BETTER than the 5 before (reach): film3d 0 s, title shape statement, topic money - keep what made it work."
-   },
-   "tema3d": "befektetes",
-   "nyitas": "allitas",
-   "helyszin": "konyha"
-  },
-  {
    "key": "2026-12-28-5",
    "title": "She buried a jar with my name on it",
    "posted_at": "2026-12-28T15:58:17",
-   "age_h": 113,
+   "age_h": 120,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -104,10 +72,40 @@
    "helyszin": "hátsó kert"
   },
   {
+   "key": "2026-12-28-14",
+   "title": "I paid my daughter $5 for every dinner I missed.",
+   "posted_at": "2026-12-31T18:59:23",
+   "age_h": 45,
+   "format": "film3d",
+   "kind": "film3d",
+   "seconds": 0,
+   "title_shape": "statement",
+   "topic": "money",
+   "views": 997,
+   "v48": 1057,
+   "estimate": true,
+   "stayed": null,
+   "avg_pct": null,
+   "youtube_id": "A59dWQ19giQ",
+   "lesson": {
+    "verdict": "hasonló",
+    "ratio": 1.06,
+    "good": [],
+    "bad": [],
+    "reasons": [
+     "1,057 nézés 48 óra alatt (becslés), az előző 5 medián 1,000: 1.06x"
+    ],
+    "writer": "Average: film3d 0 s, title shape statement, topic money."
+   },
+   "tema3d": "befektetes",
+   "nyitas": "allitas",
+   "helyszin": "konyha"
+  },
+  {
    "key": "2026-12-28-9",
    "title": "Seat 14 was sold every Friday. Nobody sat there.",
    "posted_at": "2026-12-29T21:55:49",
-   "age_h": 83,
+   "age_h": 90,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
@@ -142,7 +140,7 @@
    "key": "2026-12-28-11",
    "title": "The smartest kid failed every test. On purpose.",
    "posted_at": "2026-12-30T17:59:07",
-   "age_h": 63,
+   "age_h": 70,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
@@ -177,27 +175,29 @@
    "key": "2026-12-28-15",
    "title": "My grandson is 30. I still tie his shoes.",
    "posted_at": "2027-01-01T00:51:13",
-   "age_h": 32,
+   "age_h": 39,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
    "title_shape": "two_beat",
    "topic": "parents_grandparents",
-   "views": 542,
-   "v48": 808,
+   "views": 577,
+   "v48": 703,
    "estimate": true,
    "stayed": null,
    "avg_pct": null,
    "youtube_id": "ScXmv-fBcDQ",
    "lesson": {
-    "verdict": "hasonló",
-    "ratio": 0.81,
+    "verdict": "rosszabb",
+    "ratio": 0.7,
     "good": [],
-    "bad": [],
-    "reasons": [
-     "808 nézés 48 óra alatt (becslés), az előző 5 medián 1,000: 0.81x"
+    "bad": [
+     "reach"
     ],
-    "writer": "Average: film3d 0 s, title shape two_beat, topic parents_grandparents."
+    "reasons": [
+     "703 nézés 48 óra alatt (becslés), az előző 5 medián 1,000: 0.7x"
+    ],
+    "writer": "WORSE than the 5 before (reach): film3d 0 s, title shape two_beat, topic parents_grandparents - do not repeat this combination; fix the weak part."
    },
    "tema3d": "nagyszulo",
    "nyitas": "allitas",
@@ -207,7 +207,7 @@
    "key": "2026-12-28-8",
    "title": "My dad fished 9 years without a hook.",
    "posted_at": "2026-12-29T17:29:23",
-   "age_h": 88,
+   "age_h": 95,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -242,7 +242,7 @@
    "key": "2026-12-28-12",
    "title": "Every Friday I cut the power in my own restaurant.",
    "posted_at": "2026-12-30T22:30:36",
-   "age_h": 59,
+   "age_h": 66,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
@@ -275,7 +275,7 @@
    "key": "2026-12-28-10",
    "title": "My brother quit saving at 30. He still beat me.",
    "posted_at": "2026-12-30T12:42:32",
-   "age_h": 68,
+   "age_h": 76,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 0,
@@ -310,7 +310,7 @@
    "key": "2026-12-28-6",
    "title": "I bought dinner for an empty chair. 9 years.",
    "posted_at": "2026-12-28T20:36:10",
-   "age_h": 108,
+   "age_h": 116,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -347,7 +347,7 @@
    "key": "2026-12-28-4",
    "title": "I own my neighbor's house. He has no idea.",
    "posted_at": "2026-12-28T12:51:12",
-   "age_h": 116,
+   "age_h": 123,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -383,7 +383,7 @@
    "key": "2026-12-28-7",
    "title": "My wife stole $20 from me every Friday.",
    "posted_at": "2026-12-29T12:36:27",
-   "age_h": 92,
+   "age_h": 100,
    "format": "film3d",
    "kind": "film3d",
    "seconds": 24,
@@ -415,10 +415,19 @@
    "helyszin": "nappali"
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "title": "My son made me a visitor badge. For our house.",
+   "age_h": 24
+  },
+  {
+   "title": "Every Sunday, I fake being asleep in his car.",
+   "age_h": 24
+  }
+ ],
  "compare": {
   "v48": {
-   "uj": 567.0,
+   "uj": 514.5,
    "regi": 841.0
   },
   "stayed": {
@@ -440,17 +449,17 @@
    ],
    [
     "nagyszulo",
-    808,
+    703,
     1
    ],
    [
     "befektetes",
-    709.5,
+    609.0,
     2
    ],
    [
     "penz",
-    651.0,
+    592.0,
     2
    ],
    [
@@ -504,17 +513,17 @@
   "helyszin": [
    [
     "régi bolt pultja: polcok",
-    1268,
-    1
-   ],
-   [
-    "konyha",
-    1258,
+    1150,
     1
    ],
    [
     "hátsó kert",
     1131,
+    1
+   ],
+   [
+    "konyha",
+    1057,
     1
    ],
    [
@@ -529,7 +538,7 @@
    ],
    [
     "bejárati ajtó",
-    808,
+    703,
     1
    ],
    [
@@ -566,12 +575,12 @@
   "title_shape": [
    [
     "statement",
-    728.5,
+    691.5,
     6
    ],
    [
     "two_beat",
-    484.5,
+    432.0,
     6
    ]
   ]
@@ -579,14 +588,14 @@
  "next_hu": [
   "Téma: legjobb a(z) gyerek (1066 nézés 48 óra alatt), leggyengébb a(z) hazassag (513).",
   "Nyitás: legjobb a(z) allitas (1000 nézés 48 óra alatt), leggyengébb a(z) titok (18).",
-  "Fő helyszín: legjobb a(z) régi bolt pultja: polcok (1268 nézés 48 óra alatt), leggyengébb a(z) nappali (2).",
-  "Címforma: legjobb a(z) statement (728 nézés 48 óra alatt), leggyengébb a(z) two_beat (484).",
-  "A 3D filmek 0.7x annyi nézést hoznak 48 óra alatt, mint a régi kinézet (567 a 841 helyett)."
+  "Fő helyszín: legjobb a(z) régi bolt pultja: polcok (1150 nézés 48 óra alatt), leggyengébb a(z) nappali (2).",
+  "Címforma: legjobb a(z) statement (692 nézés 48 óra alatt), leggyengébb a(z) two_beat (432).",
+  "A 3D filmek 0.6x annyi nézést hoznak 48 óra alatt, mint a régi kinézet (514 a 841 helyett)."
  ],
  "next_rules": [
   "tema3d: make 2 of the next 3 films 'gyerek' (median 1066 views at 48 h), rest 'hazassag' (513).",
   "nyitas: make 2 of the next 3 films 'allitas' (median 1000 views at 48 h), rest 'titok' (18).",
-  "helyszin: make 2 of the next 3 films 'régi bolt pultja: polcok' (median 1268 views at 48 h), rest 'nappali' (2).",
-  "title_shape: make 2 of the next 3 films 'statement' (median 728 views at 48 h), rest 'two_beat' (484)."
+  "helyszin: make 2 of the next 3 films 'régi bolt pultja: polcok' (median 1150 views at 48 h), rest 'nappali' (2).",
+  "title_shape: make 2 of the next 3 films 'statement' (median 692 views at 48 h), rest 'two_beat' (432)."
  ]
 }
